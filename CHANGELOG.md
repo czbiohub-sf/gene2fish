@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.14.5](https://github.com/czbiohub-sf/gene2fish/compare/v0.14.4...v0.14.5) (2026-12-21)
+
+
+### Misc
+
+* bump vite from 8.3.4 to 8.4.3 in /frontend ([#247](https://github.com/czbiohub-sf/gene2fish/issues/247)) ([bb06a68](https://github.com/czbiohub-sf/gene2fish/commit/bb06a68a22e719b64685261039d46159c101c82f))
+* update 'stack' helm chart version for gene2fish prod ([#184](https://github.com/czbiohub-sf/gene2fish/issues/184)) ([f55168d](https://github.com/czbiohub-sf/gene2fish/commit/f55168d81360b4743f6ab4918541039f61a3c392))
+* update 'stack' helm chart version for gene2fish rdev ([#185](https://github.com/czbiohub-sf/gene2fish/issues/185)) ([830d5c1](https://github.com/czbiohub-sf/gene2fish/commit/830d5c1486ab093013b25fcda0aa89243fadef39))
+* update 'stack' helm chart version for gene2fish staging ([#183](https://github.com/czbiohub-sf/gene2fish/issues/183)) ([4503c3a](https://github.com/czbiohub-sf/gene2fish/commit/4503c3a8d0949183fdc2a014182e886e274f3c34))
+
 ## [0.14.4](https://github.com/czbiohub-sf/gene2fish/compare/v0.14.3...v0.14.4) (2026-11-04)
 
 
